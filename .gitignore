@@ -14,3 +14,6 @@ playwright-report/
 .env*
 !.env.example
 .venv/
+Boox-Planner-Sync-/
+rubberduck/
+screenpipe/
