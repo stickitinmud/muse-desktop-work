@@ -20,3 +20,4 @@ screenpipe/
 muse-desktop-work/
 peripheral-config/
 claude-sandbox/
+__pycache__/
